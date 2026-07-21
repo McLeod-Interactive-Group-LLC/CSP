@@ -1,0 +1,16 @@
+Cooren Signal Protocol (CSP)
+Copyright 2026 McLeod Interactive Group LLC
+
+This product includes software developed by McLeod Interactive Group LLC.
+
+The Cooren Signal Protocol specification and this reference implementation
+are released to the public under the Apache License, Version 2.0.
+
+The following are NOT part of this release and remain the property of
+McLeod Interactive Group LLC:
+  - The Cooren AF (agentic firewall) gate logic.
+  - The intent-alignment scorer and the founding question set that decide
+    keystone succession and detect authority capture (CSP Specification
+    §5.5). This repository ships only a public interface and a reference
+    stub; the production scorer is private.
+  - Any other MIG core intellectual property on which Cooren is built.
